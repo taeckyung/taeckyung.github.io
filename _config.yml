@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Taeckyung Lee
-title: Ph.D. Candidate, KAIST
+title: Upcoming Ph.D. Graduate, KAIST
 email: taeckyung@kaist.ac.kr
 # email_title: Email (Email title override)
 phone: 
@@ -47,13 +47,13 @@ additional_links:
 # gtm: "GTM-0000000"
 # gtag: "UA-00000000-0"
 gtag: G-R2EM4J3E8J
-description: "Taeckyung (TK) Lee — Ph.D. candidate at KAIST MIIL. Research on adaptation, mobile AI, and personalization. Works include BiTTA (ICML 2025), AETTA (CVPR 2024), SoTTA (NeurIPS 2023). Also known as Taeckyung Lee, TK Lee, Taekyung Lee, v-taeclee."
+description: "Taeckyung (TK) Lee — upcoming Ph.D. graduate at KAIST MIIL. Research on adaptation, mobile AI, and personalization. Works include BiTTA (ICML 2025), AETTA (CVPR 2024), SoTTA (NeurIPS 2023). Also known as Taeckyung Lee, TK Lee, Taekyung Lee, v-taeclee."
 
 # About Section
 # about_title: About Me (Use this to override about section title)
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
-  I am a Ph.D. candidate at <a href="https://miil.kaist.ac.kr" target="_blank">KAIST MIIL</a>, under the guidance of <a href="https://sites.google.com/site/wewantsj/" target="_blank">Prof. Sung-Ju Lee</a>, with close collaboration with <a href="https://alinlab.kaist.ac.kr/shin.html" target="_blank">Prof. Jinwoo Shin</a> and <a href="https://taesikgong.com" target="_blank">Prof. Taesik Gong</a>. I earned my M.S. in Electrical Engineering from KAIST, also under the supervision of <a href="https://sites.google.com/site/wewantsj/" target="_blank">Prof. Sung-Ju Lee</a>. I completed my B.S. in Computing at KAIST, graduating Magna Cum Laude.
+  I am an upcoming Ph.D. graduate from <a href="https://miil.kaist.ac.kr" target="_blank">KAIST MIIL</a>, under the guidance of <a href="https://sites.google.com/site/wewantsj/" target="_blank">Prof. Sung-Ju Lee</a>, with close collaboration with <a href="https://alinlab.kaist.ac.kr/shin.html" target="_blank">Prof. Jinwoo Shin</a> and <a href="https://taesikgong.com" target="_blank">Prof. Taesik Gong</a>. I earned my M.S. in Electrical Engineering from KAIST, also under the supervision of <a href="https://sites.google.com/site/wewantsj/" target="_blank">Prof. Sung-Ju Lee</a>. I completed my B.S. in Computing at KAIST, graduating Magna Cum Laude.
   
   I am interested in enhancing the test-time performance of foundation models, with a particular focus on test-time adaptation (TTA) and LLM post-training, enabling on-the-fly adaptation with minimal human guidance. 
   My recent work includes "BiTTA" (ICML 2025), "AETTA" (CVPR 2024), and "SoTTA" (NeurIPS 2023), which focus on (1) RL-inspired adaptation with a few user feedback,
@@ -105,7 +105,8 @@ content:
   - title: Latest News
     layout: text
     content: |
-      **2026.06** First-author paper accepted at AI4Math Workshop @ ICML '26. See you at ICML!
+      **2026.11** Successfully defended my Ph.D. dissertation.
+      <br>**2026.06** First-author paper accepted at AI4Math Workshop @ ICML '26. See you at ICML!
       <br>**2026.01** Co-author paper (Beyond Hearing), worked during MSRA internship, accepted at ICLR '26.
       <br>**2025.07**  Research intern at Microsoft Research Asia (Advisor: [Lili Qiu](https://www.microsoft.com/en-us/research/people/liliqiu/)).
       <br>**2025.06**  Recognized as an Outstanding Reviewer at CVPR '25 (Top-5.6%).
@@ -123,9 +124,9 @@ content:
     layout: list
     content:
       - layout: top
-        title: Ph.D. Candidate, KAIST
-        sub_title: Ph.D. Candidate in School of Electrical Engineering (Advisor&#58; <a href="https://sites.google.com/site/wewantsj/" target="_blank"><b>Prof. Sung-Ju Lee</b></a>)
-        caption: 2022.08 - Present
+        title: Ph.D., KAIST
+        sub_title: Ph.D. in School of Electrical Engineering (Advisor&#58; <a href="https://sites.google.com/site/wewantsj/" target="_blank"><b>Prof. Sung-Ju Lee</b></a>)
+        caption: 2022.08 - 2027.02 (Expected)
     
       - layout: top
         title: M.S., KAIST
